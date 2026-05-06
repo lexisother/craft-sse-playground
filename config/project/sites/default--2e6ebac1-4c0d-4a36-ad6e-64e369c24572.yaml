@@ -1,0 +1,8 @@
+baseUrl: $PRIMARY_SITE_URL
+handle: default
+hasUrls: true
+language: en
+name: 'Craft SSE'
+primary: true
+siteGroup: 7b52c63e-ebc4-4e1d-a8e4-86e9742b841c # Craft SSE
+sortOrder: 1

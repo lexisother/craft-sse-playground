@@ -1,0 +1,27 @@
+dateModified: 1778078733
+email:
+  fromEmail: alyxia@brik.digital
+  fromName: 'Craft SSE'
+  transportType: craft\mail\transportadapters\Sendmail
+meta:
+  __names__:
+    2e6ebac1-4c0d-4a36-ad6e-64e369c24572: 'Craft SSE' # Craft SSE
+    7b52c63e-ebc4-4e1d-a8e4-86e9742b841c: 'Craft SSE' # Craft SSE
+plugins:
+  sse:
+    edition: standard
+    enabled: true
+    schemaVersion: 5.0.0
+system:
+  edition: solo
+  live: true
+  name: 'Craft SSE'
+  schemaVersion: 5.9.0.8
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  require2fa: false
+  requireEmailVerification: true
